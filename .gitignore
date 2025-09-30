@@ -6,6 +6,8 @@
 # API Keys 和配置
 secrets.json
 api_keys.txt
+push_to_github.bat
+PUSH_INSTRUCTIONS.md
 
 # Python
 __pycache__/
