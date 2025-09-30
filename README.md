@@ -48,7 +48,7 @@ This is an innovative AI system that combines immersive role-playing conversatio
 #### Quick Start
 1. **Clone and Install**:
    ```bash
-   git clone [repository_url]
+   git clone git@github.com:yadan1009/chatstable.git
    cd chatstable
    pip install -r requirements.txt
    ```
@@ -195,7 +195,7 @@ chatstable/
 #### 快速开始
 1. **克隆和安装**:
    ```bash
-   git clone [仓库地址]
+   git clone git@github.com:yadan1009/chatstable.git
    cd chatstable
    pip install -r requirements.txt
    ```
@@ -320,6 +320,8 @@ MIT License
 
 欢迎提交Issues和Pull Requests！
 
+GitHub仓库：[https://github.com/yadan1009/chatstable](https://github.com/yadan1009/chatstable)
+
 ---
 
 **享受与AI角色的沉浸式对话体验！🎭✨**
@@ -345,7 +347,8 @@ MIT License
 如果你遇到问题，可以：
 1. 查看控制台输出的错误信息
 2. 检查`prompt_log.txt`中的提示词日志
-3. 在GitHub Issues中报告问题
+3. 在[GitHub Issues](https://github.com/yadan1009/chatstable/issues)中报告问题
+4. 查看[SD_SETUP_GUIDE.md](SD_SETUP_GUIDE.md)获取Stable Diffusion配置帮助
 
 ---
 
